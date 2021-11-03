@@ -12,6 +12,7 @@
 | column name     | data type | details          |
 |-----------------|-----------|------------------|
 | id              | integer   | not null, pk     |
+| name            | varchar   | not null         |
 | username        | varchar   | not null         |
 | email           | varchar   | not null, unique |
 | hashed_password | bytea     | not null         |
