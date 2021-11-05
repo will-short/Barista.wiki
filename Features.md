@@ -1,11 +1,11 @@
-# 1. Checkins 
+# 1. Checkins (CRUD)
 * Users can checkin either by a location or by drink
 * Checkins will show on the users feed (bonus show on friends feed)
 * Checkins can include a drink, location, a rating of users experience, an image, any badges earned and a description
 * Other users can like/unlike checkins
 * User that posted Checkin can edit/delete it after posting
 
-# 2. Comments
+# 2. Comments (CRUD)
 * Other users can comment on a checkin
 * Comments can be edited or deleted by user that commented
 
