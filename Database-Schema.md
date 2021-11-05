@@ -66,7 +66,6 @@
 | description | varchar   | not null     |
 | image       | varchar   |              |
 | rating      | numeric   |              |
-| coordinates | array     | not null     |
 | created_at  | timestamp | not null     |
 | updated_at  | timestamp | not null     |
 
