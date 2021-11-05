@@ -1,9 +1,4 @@
-<p align="center">
-  <a href="https://dbdiagram.io/d/618171fed5d522682df5839e" target="_blank"><img src="https://i.ibb.co/vhKzgzx/database-schema.png"
-  alt="Database Scheme"/></a>
-  <br>
-  <em>(Click on image for link to dbdiagram.io) </em>
-</p>
+<iframe width="560" height="315" src='https://dbdiagram.io/embed/618171fed5d522682df5839e'> </iframe>
 
 ***
 
