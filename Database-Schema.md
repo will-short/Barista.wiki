@@ -49,12 +49,13 @@
 | id          | integer   | not null, pk |
 | name        | varchar   | not null     |
 | description | varchar   | not null     |
-| ingredients | array     | not null     |
+|ingredient_id| integer   | not null,fk  |
 | created_at  | timestamp | not null     |
 | updated_at  | timestamp | not null     |
 
 * `group_id` references `Group` table
 * `owner_id` references `Users` table
+* `ingredient_id` references `ingredients` table
 
 
 ### Locations
