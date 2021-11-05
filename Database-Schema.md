@@ -19,7 +19,6 @@
 | hashed_password | bytea     | not null         |
 | profile_image   | varchar   |                  |
 | location        | varchar   |                  |
-| friends         | array     |                  |
 | created_at      | timestamp | not null         |
 | updated_at      | timestamp | not null         |
 
@@ -32,7 +31,6 @@
 | description | varchar   |              |
 | image       | varchar   |              |
 | rating      | numeric   |              |
-| badge_id    | integer   | not null, fk |
 | drink_id    | integer   | not null, fk |
 | location_id | integer   | not null, fk |
 | user_id     | integer   | not null, fk |
@@ -40,23 +38,9 @@
 | updated_at  | timestamp | not null     |
 
 * `user_id` references `Users` table
-* `badge_id` references `Badges` table
 * `drink_id` references `Drinks` table
 * `location_id` references `Locations` table
 
-
-### Badges
-
-| column name | data type | details      |
-|-------------|-----------|--------------|
-| id          | integer   | not null, pk |
-| name        | varchar   | not null     |
-| image       | varchar   |              |
-| user_id     | integer   | not null, fk |
-| created_at  | timestamp | not null     |
-| updated_at  | timestamp | not null     |
-
-* `user_id` references `Users` table
 
 ### Drinks
 
@@ -71,7 +55,6 @@
 
 * `group_id` references `Group` table
 * `owner_id` references `Users` table
-
 
 
 ### Locations
