@@ -1,4 +1,10 @@
-<iframe width="560" height="315" src='https://dbdiagram.io/embed/618171fed5d522682df5839e'> </iframe>
+<p align="center">
+  <a href="https://dbdiagram.io/d/61676a57940c4c4eec945182
+  " target="_blank"><img src="https://i.ibb.co/T0m0CVv/Untitled.png"
+  alt="Database Scheme"/></a>
+  <br>
+  <em>(Click on image for link to dbdiagram.io) </em>
+</p>
 
 ***
 
