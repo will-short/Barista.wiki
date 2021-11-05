@@ -24,6 +24,6 @@
 * not logged in users will see a most recent posts feed.
 * logged in users will see a feed by location (bonus and friends)
 
-# 5. Profile
+# 6. Profile
 * Profile will display users name, username, location, profile image, all badges earned by user and (bonus a list of their friends)
 * display a feed of users checkins under profile
