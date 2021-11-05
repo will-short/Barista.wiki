@@ -56,6 +56,15 @@
 * `owner_id` references `Users` table
 * `ingredient_id` references `ingredients` table
 
+### Ingredients 
+
+| column name | data type | details      |
+|-------------|-----------|--------------|
+| id          | integer   | not null, pk |
+| name        | varchar   | not null     |
+| created_at  | timestamp | not null     |
+| updated_at  | timestamp | not null     |
+
 
 ### Locations
 
