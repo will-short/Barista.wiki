@@ -33,11 +33,11 @@
 | rating      | numeric   |              |
 | drink_id    | integer   | not null, fk |
 | location_id | integer   | not null, fk |
-| user_id     | integer   | not null, fk |
+| owner_id     | integer   | not null, fk |
 | created_at  | timestamp | not null     |
 | updated_at  | timestamp | not null     |
 
-* `user_id` references `Users` table
+* `owner_id` references `Users` table
 * `drink_id` references `Drinks` table
 * `location_id` references `Locations` table
 
