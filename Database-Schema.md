@@ -48,7 +48,7 @@
 | id          | integer   | not null, pk |
 | name        | varchar   | not null     |
 | description | varchar   | not null     |
-|ingredient_id| integer   | not null,fk  |
+|ingredients  | string    | not null,fk  |
 | created_at  | timestamp | not null     |
 | updated_at  | timestamp | not null     |
 
