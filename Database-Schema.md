@@ -48,6 +48,7 @@
 | id          | integer   | not null, pk |
 | name        | varchar   | not null     |
 | description | varchar   | not null     |
+| image       | varchar   |              |
 |ingredients  | string    | not null,fk  |
 | created_at  | timestamp | not null     |
 | updated_at  | timestamp | not null     |
