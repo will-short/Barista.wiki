@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://dbdiagram.io/d/618171fed5d522682df5839e" target="_blank"><img src="https://res.cloudinary.com/dc9htgupc/image/upload/v1636406465/jvevt1ghmnhowdt74rou.png"
+  <a href="https://res.cloudinary.com/dc9htgupc/image/upload/v1636975264/samples/r0tsl4rm9wmschhl41zu.png" target="_blank"><img src="https://res.cloudinary.com/dc9htgupc/image/upload/v1636406465/jvevt1ghmnhowdt74rou.png"
   alt="Database Scheme"/></a>
   <br>
   <em>(Click on image for link to dbdiagram.io) </em>
@@ -31,8 +31,8 @@
 | image       | varchar   |              |
 | rating      | numeric   |              |
 | drink_id    | integer   | not null, fk |
-| location_id | integer   | not null, fk |
-| owner_id     | integer   | not null, fk |
+| location    | varchar   |              |
+| owner_id    | integer   | not null, fk |
 | created_at  | timestamp | not null     |
 | updated_at  | timestamp | not null     |
 
@@ -58,16 +58,7 @@
 * `ingredient_id` references `ingredients` table
 
 
-### Locations
 
-| column name | data type | details      |
-|-------------|-----------|--------------|
-| id          | integer   | not null, pk |
-| name        | varchar   | not null     |
-| description | varchar   | not null     |
-| image       | varchar   |              |
-| created_at  | timestamp | not null     |
-| updated_at  | timestamp | not null     |
 
 ### Comments
 
